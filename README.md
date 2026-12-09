@@ -8,9 +8,9 @@ An exact, standard-library Python 3.13 solver for batches of four-neighbor grid 
 
 ## Run it
 
-`sh
+```sh
 python main.py case.in case.out
-`
+```
 
 The official sandbox is also supported: the program reads the sole case in /input and writes the corresponding answer file in /output. No dependencies or network calls.
 
